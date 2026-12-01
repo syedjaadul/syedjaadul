@@ -39,7 +39,7 @@ The following practice projects are being published as part of my professional p
 | Project | Domain |
 | --- | --- |
 | [Retail Sales & Outlet Performance Analysis](https://github.com/syedjaadul/retail-sales-outlet-analysis) | Retail analytics |
-| Sales & Order Management Analytics | Sales and operations |
+| [Sales & Order Management Analytics](https://github.com/syedjaadul/sales-order-management-analytics) | Sales and operations |
 | E-Commerce Sales & Profitability Analysis | E-commerce |
 | HR Workforce & Employee Performance Analytics | HR analytics |
 | Financial Performance & Discount Analysis | Financial reporting |
