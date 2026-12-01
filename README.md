@@ -34,11 +34,11 @@ Content Auditor | November 2020 – January 2024
 
 ## Power BI Portfolio
 
-The following practice projects are being prepared for publication:
+The following practice projects are being published as part of my professional portfolio:
 
 | Project | Domain |
 | --- | --- |
-| Retail Sales & Outlet Performance Analysis | Retail analytics |
+| [Retail Sales & Outlet Performance Analysis](https://github.com/syedjaadul/retail-sales-outlet-analysis) | Retail analytics |
 | Sales & Order Management Analytics | Sales and operations |
 | E-Commerce Sales & Profitability Analysis | E-commerce |
 | HR Workforce & Employee Performance Analytics | HR analytics |
