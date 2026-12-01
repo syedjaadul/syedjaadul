@@ -42,7 +42,7 @@ The following practice projects are being published as part of my professional p
 | [Sales & Order Management Analytics](https://github.com/syedjaadul/sales-order-management-analytics) | Sales and operations |
 | [E-Commerce Sales & Profitability Analysis](https://github.com/syedjaadul/ecommerce-sales-profitability) | E-commerce |
 | [HR Workforce & Employee Performance Analytics](https://github.com/syedjaadul/hr-workforce-performance) | HR analytics |
-| Financial Performance & Discount Analysis | Financial reporting |
+| [Financial Performance & Discount Analysis](https://github.com/syedjaadul/financial-performance-discounts) | Financial reporting |
 | Employee Management & Salary Analytics | Employee MIS |
 
 ## Education
