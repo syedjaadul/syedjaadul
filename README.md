@@ -34,7 +34,7 @@ Content Auditor | November 2020 – January 2024
 
 ## Power BI Portfolio
 
-The following practice projects are being published as part of my professional portfolio:
+The following six practice projects are published as part of my professional portfolio:
 
 | Project | Domain |
 | --- | --- |
@@ -43,7 +43,7 @@ The following practice projects are being published as part of my professional p
 | [E-Commerce Sales & Profitability Analysis](https://github.com/syedjaadul/ecommerce-sales-profitability) | E-commerce |
 | [HR Workforce & Employee Performance Analytics](https://github.com/syedjaadul/hr-workforce-performance) | HR analytics |
 | [Financial Performance & Discount Analysis](https://github.com/syedjaadul/financial-performance-discounts) | Financial reporting |
-| Employee Management & Salary Analytics | Employee MIS |
+| [Employee Management & Salary Analytics](https://github.com/syedjaadul/employee-management-salary) | Employee MIS |
 
 ## Education
 
